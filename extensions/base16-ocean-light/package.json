@@ -1,0 +1,51 @@
+{
+	"name": "base16-ocean-light",
+	"displayName": "Base16 Ocean Light",
+	"description": "Base16 Ocean Light Theme for Visual Studio Code / Cursor",
+	"version": "1.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/jonathansimmons/base16-ocean-themes"
+	},
+	"author": {
+		"name": "Jonathan Simmons",
+		"email": "jonathan@example.com"
+	},
+	"bugs": {
+		"url": "https://github.com/jonathansimmons/base16-ocean-themes/issues",
+		"email": "jonathan@example.com"
+	},
+	"publisher": "jonathansimmons",
+	"engines": {
+		"vscode": "^1.11.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"workbench",
+		"ocean",
+		"light",
+		"base16"
+	],
+	"homepage": "https://github.com/jonathansimmons/base16-ocean-themes",
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#eff1f5",
+		"theme": "light"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Base16 Ocean Light",
+				"uiTheme": "vs",
+				"path": "./themes/Ocean Light.json"
+			}
+		]
+	},
+	"scripts": {
+		"build": "vsce package",
+		"publish": "vsce publish"
+	}
+}

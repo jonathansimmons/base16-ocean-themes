@@ -1,0 +1,52 @@
+{
+	"name": "base16-ocean-256",
+	"displayName": "Base16 Ocean Dark 256",
+	"description": "Base16 Ocean Dark 256-color optimized theme for Visual Studio Code / Cursor",
+	"version": "1.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/jonathansimmons/base16-ocean-themes"
+	},
+	"author": {
+		"name": "Jonathan Simmons",
+		"email": "jonathan@example.com"
+	},
+	"bugs": {
+		"url": "https://github.com/jonathansimmons/base16-ocean-themes/issues",
+		"email": "jonathan@example.com"
+	},
+	"publisher": "jonathansimmons",
+	"engines": {
+		"vscode": "^1.11.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"workbench",
+		"ocean",
+		"dark",
+		"base16",
+		"256"
+	],
+	"homepage": "https://github.com/jonathansimmons/base16-ocean-themes",
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#2b303b",
+		"theme": "dark"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Base16 Ocean Dark 256",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Ocean Dark 256.json"
+			}
+		]
+	},
+	"scripts": {
+		"build": "vsce package",
+		"publish": "vsce publish"
+	}
+}
